@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тастанбек Мұхаммеджан — Профиль</title>
+  <style>
+    :root {
+      --bg: linear-gradient(180deg, #e0f2fe 0%, #eff6ff 100%);
+      --card: #ffffff;
+      --text: #1e293b;
+      --accent: #3b82f6;
+      --accent2: #6366f1;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", "Poppins", sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      width: 100%;
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(90deg, var(--accent2), var(--accent));
+      color: white;
+      border-bottom-left-radius: 50px;
+      border-bottom-right-radius: 50px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      font-size: 2em;
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+
+    main {
+      width: 100%;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    section {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    section:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    h2 {
+      font-size: 1.4em;
+      color: var(--accent);
+      margin-bottom: 12px;
+      border-left: 4px solid var(--accent2);
+      padding-left: 10px;
+    }
+
+    p {
+      line-height: 1.8;
+      color: #334155;
+      font-size: 1em;
+    }
+
+    a {
+      color: var(--accent2);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    a:hover {
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      background: var(--accent);
+      color: white;
+      padding: 25px;
+      width: 100%;
+      border-top-left-radius: 30px;
+      border-top-right-radius: 30px;
+      box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.1);
+      font-size: 0.9em;
+      margin-top: auto;
+    }
+
+    @media (max-width: 700px) {
+      header h1 {
+        font-size: 1.5em;
+      }
+      section {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Тастанбек Мұхаммеджан Мейірбекұлы</h1>
+    <p>Болашақ математика мұғалімі • Студент</p>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Қош келдіңіз!</h2>
+      <p>Мен — Тастанбек Мұхаммеджан Мейірбекұлы, студент және болашақ математика мұғалімі. Қазіргі таңда педагогика мен математиканы терең меңгеріп, осы білімімді болашақ оқушыларыммен бөлісуді мақсат етемін.</p>
+    </section>
+
+    <section id="about">
+      <h2>Мен туралы</h2>
+      <p>Мен ҰБТ-дан 121 балл жинап, жоғары оқу орнына түстім. Математика мен үшін тек формулалар емес — ойлау мәдениетінің тілі. Әр оқушының өз қабілетін ашуға және пәнге қызығушылығын арттыруға көмектескім келеді.  
+      Бос уақытымда білім беру әдістерін зерттеп, цифрлық құралдармен жұмыс істеймін. Сонымен қатар кино және футболға қызығушылығым бар. Мақсатым — болашақта шығармашыл әрі сенімді ұрпақ тәрбиелеу.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Байланыс</h2>
+      <p>📧 Email: <a href="mailto:muhamedjantastanbek@gmail.com">muhamedjantastanbek@gmail.com</a></p>
+      <p>📱 Телефон: <a href="tel:+77784097634">+7 (778) 409 76 34</a></p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Тастанбек Мұхаммеджан Мейірбекұлы — Барлық құқықтар қорғалған.
+  </footer>
+</body>
+</html>
